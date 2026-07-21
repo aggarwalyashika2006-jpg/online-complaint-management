@@ -1,0 +1,2 @@
+ADMIN001|System Administrator|admin@cms.com|admin123|ADMIN
+USR63A779|yashika|na|123|USER
